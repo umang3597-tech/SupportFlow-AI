@@ -1,0 +1,35 @@
+TAP version 13
+# 2026-12-16T13:49:53.544Z EMP-06 Blocked: 0 processed, 4 blocked, 0 failed
+# 2026-12-16T13:49:53.547Z EMP-02 Success: 4 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.551Z EMP-03 Success: 4 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.553Z EMP-04 Success: 4 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.554Z EMP-05 Success: 4 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.557Z EMP-06 Success: 4 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.560Z EMP-07 Success: 4 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.561Z EMP-08 Success: {"total":4,"ready":4,"escalated":0,"approved":0,"pending":0}
+# 2026-12-16T13:49:53.561Z EMP-01 Success: Audited 7 workers; 7 latest successful; 7 ran in this batch
+# 2026-12-16T13:49:53.563Z EMP-02 No work: 0 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.564Z EMP-03 No work: 0 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.565Z EMP-04 No work: 0 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.566Z EMP-05 No work: 0 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.567Z EMP-06 No work: 0 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.568Z EMP-07 No work: 0 processed, 0 blocked, 0 failed
+# 2026-12-16T13:49:53.569Z EMP-08 Success: {"total":4,"ready":3,"escalated":0,"approved":1,"pending":0}
+# 2026-12-16T13:49:53.572Z EMP-01 Success: Audited 7 workers; 1 latest successful; 7 ran in this batch
+# Subtest: Eight-agent demo, dependencies, audit, approval and no external sync
+ok 1 - Eight-agent demo, dependencies, audit, approval and no external sync
+  ---
+  duration_ms: 35.926177
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 151.390784
+
+HTTP smoke PASS: HTML, JS, seed, run, status, four drafts, PM audit.

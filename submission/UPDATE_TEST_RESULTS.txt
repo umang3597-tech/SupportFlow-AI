@@ -1,0 +1,6 @@
+Correction tests (Node.js 22.16.0): 2 passed, 0 failed.
+- Offline demo: 8 roles, dependencies, ticket processing, approval and no external upload.
+- Live-mode mock endpoints: all 8 agents process a sample ticket; unauthorized Google response retains all 8 rows; retry acknowledges them; repeated retry does not duplicate rows; individual agent run adds one new row.
+- Live-mode activation: MODE updated, existing mock credentials preserved.
+- Dashboard JavaScript syntax check passed.
+Actual Apps Script deployment, Google Sheets, mailbox, Windows and installed Ollama are not verified by these tests.

@@ -1,0 +1,10 @@
+[
+ {"id":"EMP-01","name":"Project Manager","short":"Management","task":"Audit seven workers, reconcile outcomes, sync ledger and publish brief","upstream":"chief-of-staff"},
+ {"id":"EMP-02","name":"Ticket Collection","short":"Intake","task":"Validate and register incoming support requests","upstream":"customer-satisfaction"},
+ {"id":"EMP-03","name":"Ticket Classification","short":"Classification","task":"Identify ticket category and urgency","upstream":"customer-satisfaction"},
+ {"id":"EMP-04","name":"Sentiment Analysis","short":"Sentiment","task":"Assess customer tone and escalation risk","upstream":"customer-satisfaction"},
+ {"id":"EMP-05","name":"Solution Research","short":"Research","task":"Retrieve relevant approved knowledge-base policies","upstream":"customer-satisfaction"},
+ {"id":"EMP-06","name":"AI Response","short":"Drafting","task":"Draft policy-grounded customer reply","upstream":"customer-satisfaction"},
+ {"id":"EMP-07","name":"Quality Assurance","short":"Quality","task":"Review reply accuracy and escalation needs","upstream":"customer-satisfaction"},
+ {"id":"EMP-08","name":"Performance Analyst","short":"Analytics","task":"Calculate support workflow metrics","upstream":"chief-of-staff"}
+]

@@ -1,0 +1,7 @@
+[
+ {"id":"KB-01","category":"account","policy":"Use the official password reset page. Never ask for passwords or verification codes. Escalate suspected account takeover to a human."},
+ {"id":"KB-02","category":"billing","policy":"Ask the customer to share an order reference through the secure support portal. Do not request card details. Duplicate charges require billing-team review; never promise refunds."},
+ {"id":"KB-03","category":"delivery","policy":"Check tracking through the official order portal. If the carrier shows delivered but the parcel is missing, escalate to the delivery team. Do not promise a delivery date."},
+ {"id":"KB-04","category":"technical","policy":"Ask for device and error details without secrets. Suggest restarting the app and checking for updates. Escalate persistent errors to technical support."},
+ {"id":"KB-05","category":"other","policy":"Acknowledge the request and route to a human specialist. Do not invent policies or make commitments."}
+]
