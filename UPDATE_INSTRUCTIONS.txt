@@ -1,0 +1,39 @@
+SUPPORTFLOW AI — UMANG SHANDILYA — WORKFLOW + VERCEL UPDATE
+
+1. Stop the old dashboard with Ctrl+C. Back up the existing project folder.
+2. Extract the ZIP to a temporary location. Copy the CONTENTS of its SupportFlow-AI
+   folder into the working project folder and choose Replace existing files.
+   Keep the existing .env and data/live/state.json. This ZIP has neither of them.
+3. Ensure .env has MODE=live and OLLAMA_MODEL=qwen2.5:3b. Existing Google URL and
+   secret remain configured. Never publish .env or secrets; rotate exposed keys.
+4. Run SETUP.bat for tests, then START_AGENCY.bat. Open http://127.0.0.1:3000.
+   Existing pending tickets will remain. Click Overview > Run all agents once.
+   Individual buttons now run prerequisites; PM runs the whole workflow first.
+   No work means idle; failed prerequisites can still block downstream work.
+   Customer drafts are subject to human review; escalation is not a failure.
+5. Confirm actual status and Google Sheet rows. For a terminal demonstration,
+   stop dashboard first and use RUN_ALL_AGENTS.bat; do not run both simultaneously.
+6. Google: if Riga code has not been installed, paste google-apps-script/Code.gs,
+   save, set Apps Script time zone to Europe/Riga, run setupAgency, verifyLedger.
+   Update the existing Web App deployment to a new version (keep the /exec URL).
+   setupAgency sets spreadsheet timezone and re-creates 18:00 Riga email trigger.
+   For same-day email retest, remove LAST_EMAIL_DATE only, run sendDailyBrief.
+7. GitHub: commit source files including .installed.json, .github, api, public,
+   scripts, agents, google-apps-script, package.json and vercel.json. Do not commit
+   .env, secrets, customer data, node_modules. Use git rather than browser folder
+   upload if you need to ensure hidden configuration files are included.
+8. Vercel: import the GitHub repository; framework Other, root folder containing
+   package.json and vercel.json, no build command, output directory public.
+   Set GOOGLE_WEB_APP_URL and GOOGLE_SECRET in Production environment variables.
+   Deploy/redeploy. Visit the assigned URL and /api/status. The dashboard is
+   a read-only synchronized view; no local ticket content or model credentials
+   are exposed. It cannot run your PC's Ollama. Local runs update the view via
+   Apps Script; dashboard polls the snapshot. Keep local PC/Ollama available for
+   actual daily agent execution. Existing Windows scheduler uses PC local time.
+9. Actual GitHub/Vercel links, daily trigger delivery and real local AI tests
+   must be verified using your own accounts. The two bundled automated tests use
+   a deterministic demo and simulated Ollama/Google endpoints, not live accounts.
+10. The .installed.json is the custom project manifest, not an upstream receipt.
+    Review README section 3 for genuine original ai-employees installation if
+    required by teacher. Existing PDF/PPT submission materials are not revised
+    in this code update; review name, schedule, and actual outcome before use.

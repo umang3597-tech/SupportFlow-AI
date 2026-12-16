@@ -1,0 +1,63 @@
+{
+  "schema": "supportflow.custom.v1",
+  "upstreamRepository": "https://github.com/markfulton/ai-employees",
+  "note": "Custom runtime configuration, not an upstream installer receipt. Run INSTALL_UPSTREAM.bat for authentic kit receipts.",
+  "employees": [
+    {
+      "id": "EMP-01",
+      "role": "Project Manager",
+      "kit": "chief-of-staff",
+      "folder": "agents/EMP-01",
+      "enabled": true
+    },
+    {
+      "id": "EMP-02",
+      "role": "Ticket Collection",
+      "kit": "customer-satisfaction",
+      "folder": "agents/EMP-02",
+      "enabled": true
+    },
+    {
+      "id": "EMP-03",
+      "role": "Ticket Classification",
+      "kit": "customer-satisfaction",
+      "folder": "agents/EMP-03",
+      "enabled": true
+    },
+    {
+      "id": "EMP-04",
+      "role": "Sentiment Analysis",
+      "kit": "customer-satisfaction",
+      "folder": "agents/EMP-04",
+      "enabled": true
+    },
+    {
+      "id": "EMP-05",
+      "role": "Solution Research",
+      "kit": "customer-satisfaction",
+      "folder": "agents/EMP-05",
+      "enabled": true
+    },
+    {
+      "id": "EMP-06",
+      "role": "AI Response",
+      "kit": "customer-satisfaction",
+      "folder": "agents/EMP-06",
+      "enabled": true
+    },
+    {
+      "id": "EMP-07",
+      "role": "Quality Assurance",
+      "kit": "customer-satisfaction",
+      "folder": "agents/EMP-07",
+      "enabled": true
+    },
+    {
+      "id": "EMP-08",
+      "role": "Performance Analyst",
+      "kit": "chief-of-staff",
+      "folder": "agents/EMP-08",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.env
+.env.local
+node_modules/
+data/
+.vercel/
+upstream/*/
+
+secreat.txt
+secret.txt
+.env.*
+!.env.example
+*.env.bak

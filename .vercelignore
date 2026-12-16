@@ -1,0 +1,8 @@
+.env
+.env.*
+data/
+node_modules/
+upstream/
+secreat.txt
+secret.txt
+submission/
